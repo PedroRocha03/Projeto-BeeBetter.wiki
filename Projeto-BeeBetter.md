@@ -1,4 +1,5 @@
 ![DALL·E 2025-03-08 11 59 35 - A clean and friendly app icon featuring a stylized bee with a minimalistic design, accompanied by the text 'Beebetter'  The bee should have a modern,  (1)](https://github.com/user-attachments/assets/61da7af3-a454-4e6f-baef-1a1e882e0cfe)
+<img src="https://github.com/user-attachments/assets/61da7af3-a454-4e6f-baef-1a1e882e0cfe" width="200">
 
 # Descrição
 
