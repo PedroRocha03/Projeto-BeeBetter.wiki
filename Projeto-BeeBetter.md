@@ -6,9 +6,12 @@ O **Beebetter** é uma plataforma inovadora focada na melhoria da saúde mental 
 
 ## Equipe
 
-- Gianluca Mariano Sobreiro        (SM) RA:22.122.011-4
-- Guilherme Fornagiero de Carvalho (GP) RA:22.122.016-3
-- Paulo Vinícius Bessa de Brito    (PO) RA:22.122.005-6
-- Pedro Augusto Bento Rocha        (EQ) RA:22.122.011-4
+| Nome                                     | Função | RA               |
+|------------------------------------------|--------|------------------|
+| Gianluca Mariano Sobreiro               | SM     | 22.122.011-4     |
+| Guilherme Fornagiero de Carvalho         | GP     | 22.122.016-3     |
+| Paulo Vinícius Bessa de Brito           | PO     | 22.122.005-6     |
+| Pedro Augusto Bento Rocha                | EQ     | 22.122.011-4     |
+
 
  
