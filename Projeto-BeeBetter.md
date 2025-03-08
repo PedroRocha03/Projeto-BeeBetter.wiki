@@ -1,3 +1,5 @@
+![DALL·E 2025-03-08 11 59 35 - A clean and friendly app icon featuring a stylized bee with a minimalistic design, accompanied by the text 'Beebetter'  The bee should have a modern,  (1)](https://github.com/user-attachments/assets/61da7af3-a454-4e6f-baef-1a1e882e0cfe)
+
 # Descrição
 
 O **Beebetter** é uma plataforma inovadora focada na melhoria da saúde mental da geração Z, ajudando a combater a dependência digital e o vício em gatilhos rápidos de dopamina. O projeto oferece uma comunidade segura onde usuários podem compartilhar experiências sem julgamentos, além de fornecer acesso facilitado a terapeutas.
