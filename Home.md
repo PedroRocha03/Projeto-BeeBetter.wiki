@@ -1,1 +1,0 @@
-O Beebetter é uma plataforma inovadora focada na melhoria da saúde mental da geração Z, ajudando a combater a dependência digital e o vício em gatilhos rápidos de dopamina. O projeto oferece uma comunidade segura onde usuários podem compartilhar experiências sem julgamentos, além de fornecer acesso facilitado a terapeutas.
