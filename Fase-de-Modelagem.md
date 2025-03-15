@@ -12,7 +12,7 @@
 ![image](https://github.com/user-attachments/assets/0216a221-bafe-4442-b2e3-1f551282691d)
 
 ## Solicitar chat com psicólogo
-![image](https://github.com/user-attachments/assets/07ad128c-dcf9-449f-b08b-ef8b19b69e2a)
+![image](https://github.com/user-attachments/assets/1cf99740-fac4-4916-8e3f-3011ec8614c8)
 
 # 2. Modelo de Processo de Negócio To be
 ## Criar Comunidade
