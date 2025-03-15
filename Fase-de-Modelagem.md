@@ -1,7 +1,5 @@
-# 1. Modelo de Processo de Negócio As Is 
-![AsIs drawio](https://github.com/user-attachments/assets/88fa8d7f-ddad-480d-a044-1f4cb0c33976)
 
-# 2. Modelo de Processo de Negócio To be
+# 1. Modelo de Processo de Negócio To be
 ## Criar Comunidade
 ![image](https://github.com/user-attachments/assets/ac4ab532-0db4-46a1-91d9-e05904ceb157)
 ## Criar Postagem
