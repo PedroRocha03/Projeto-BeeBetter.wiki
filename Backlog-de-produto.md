@@ -16,7 +16,7 @@ HU11 | Como psicólogo, eu quero entrar em uma comunidade já criada para ver as
 HU12 | Como usuário, eu quero me cadastrar no BeeBetter para ter acesso as funcionalidades do aplicativo | Alta
 HU13 | Como psicólogo, eu quero me cadastrar no BeeBetter para ter acesso as funcionalidades do aplicativo | Alta
 HU14 | Como usuário já cadastrado, eu quero fazer login no aplicativo para ter acesso as funcionalidades oferecidas | Alta
-HU15 | Como usuário, eu quero enviar uma mensagem no chat de um psicólogo para que possamos conversar em tempo real | Média
+HU15 | Como usuário, eu quero enviar uma mensagem no chat de um psicólogo para que possamos conversar em tempo real | Alta
 HU16 | Como psicólogo, eu quero enviar uma mensagem no chat de um usuário para que possamos conversar em tempo real | Média
 HU17 | Como usuário dono do comentário, eu quero excluir um comentário para que ele não seja mais visto por outros usuários | Alta
 HU18 | Como dono de uma comunidade, eu quero excluir um comentário de um usuário para que não seja mais visto por outros usuários | Alta
