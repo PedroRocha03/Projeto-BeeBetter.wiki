@@ -1,5 +1,20 @@
+# 1. Modelo de Processo de Negócio As IS
+## Criar Comunidade
+![image](https://github.com/user-attachments/assets/56e3f698-a3d1-466b-b2b4-7ad287561c17)
 
-# 1. Modelo de Processo de Negócio To be
+## Criar Postagem
+![image](https://github.com/user-attachments/assets/144e08bc-3f9a-4669-a91e-07dc370d4c53)
+
+## Comentar em Postagem
+![image](https://github.com/user-attachments/assets/67d1e4f9-59bd-4154-a89a-12024114e5ad)
+
+## Cadastrar-se
+![image](https://github.com/user-attachments/assets/27b1bb78-5f81-4b99-ae08-914c1082635c)
+
+## Solicitar chat com psicólogo
+![image](https://github.com/user-attachments/assets/07ad128c-dcf9-449f-b08b-ef8b19b69e2a)
+
+# 2. Modelo de Processo de Negócio To be
 ## Criar Comunidade
 ![image](https://github.com/user-attachments/assets/ac4ab532-0db4-46a1-91d9-e05904ceb157)
 ## Criar Postagem
