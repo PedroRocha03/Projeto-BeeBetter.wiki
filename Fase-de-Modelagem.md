@@ -9,7 +9,7 @@
 ![image](https://github.com/user-attachments/assets/67d1e4f9-59bd-4154-a89a-12024114e5ad)
 
 ## Cadastrar-se
-![image](https://github.com/user-attachments/assets/27b1bb78-5f81-4b99-ae08-914c1082635c)
+![image](https://github.com/user-attachments/assets/0216a221-bafe-4442-b2e3-1f551282691d)
 
 ## Solicitar chat com psicólogo
 ![image](https://github.com/user-attachments/assets/07ad128c-dcf9-449f-b08b-ef8b19b69e2a)
