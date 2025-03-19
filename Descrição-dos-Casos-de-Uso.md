@@ -20,3 +20,14 @@
 | **Fluxo Principal**          | 1. Usuário/Psicólogo seleciona opção de criar uma postagem. <br> 2. Sistema publica a postagem na comunidade. [FS001] <br> 3. Sistema notifica usuário/psicólogo da publicação da postagem com sucesso. |
 | **Fluxo Secundário [FS001]** | Caso seja uma postagem criada por um psicólogo, o sistema irá destacar a mesma.                                                                                                      |
 
+## UC-03 - Comentar em Postagem
+
+| **Identificação**            | UC-03 - Comentar em Postagem                                                                                                                                                          |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Função**                   | Comentar em postagens publicadas                                                                                                                                                   |
+| **Atores**                   | Usuário, Psicólogo                                                                                                                                                                |
+| **Pré-condição**             | Comunidade possuir pelo menos uma postagem                                                                                                                                        |
+| **Pós-condição**             | Comentários podem ser comentados por outras pessoas que usam o aplicativo                                                                                                        |
+| **Fluxo Principal**          | 1. Usuário/Psicólogo seleciona opção de comentar em uma postagem. <br> 2. Sistema publica o comentário na postagem. [FS001] <br> 3. Sistema notifica usuário/psicólogo da publicação do comentário na postagem com sucesso. |
+| **Fluxo Secundário [FS001]** | Caso seja um comentário criado por um psicólogo, o sistema irá destacar o mesmo.                                                                                                 |
+
