@@ -36,7 +36,7 @@
 | **Identificação**  | UC-04 - Acessar perfil da postagem                                                                 |
 | ------------------ | ------------------------------------------------------------------------------------------------ |
 | **Função**         | Usuário acessa perfil do psicólogo que criou a postagem destacada                               |
-| **Atores**        | Usuário, Psicólogo                                                                              |
+| **Atores**        | Usuário                                                                           |
 | **Pré-condição**  | Comunidade possuir pelo menos uma postagem por um psicólogo                                     |
 | **Pós-condição**  | Usuário pode solicitar um chat com o psicólogo                                                  |
 | **Fluxo Principal** | 1. Usuário acessa perfil da postagem destacada. <br> 2. Sistema obtém o perfil do psicólogo por um ID. <br> 3. Sistema retorna o perfil do psicólogo para o usuário. <br> 4. Redireciona para UC-05.|
