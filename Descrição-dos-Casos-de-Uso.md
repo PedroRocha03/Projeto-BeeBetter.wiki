@@ -88,3 +88,13 @@
 | **Fluxo Principal**          | 1. Psicólogo envia seu CRP. <br> 2. API faz a verificação do CRP. <br> 3. Sistema recebe os dados do CRP. <br> 4. Sistema verifica se o CRP é válido ou não. [FS001] [FS002] |
 | **Fluxo Secundário [FS001]** | 1. Sistema verifica que o CRP é inválido. <br> 2. Psicólogo recebe aviso de CRP inválido. |
 | **Fluxo Secundário [FS002]** | 1. Sistema verifica que o CRP é válido. <br> 2. Sistema envia código de verificação por e-mail. <br> 3. Redireciona para UC-09. |
+
+## UC-09 - Confirmar código de verificação
+
+| **Identificação**            | UC-09 - Confirmar código de verificação                                   |
+| ---------------------------- | ------------------------------------------------------------------------- |
+| **Função**                   | Confirmar código de verificação recebido no e-mail.                      |
+| **Atores**                   | Usuário, Psicólogo                                                       |
+| **Pré-condição**             | Ter recebido código de verificação no e-mail                             |
+| **Pós-condição**             | Usuário criado com sucesso                                               |
+| **Fluxo Principal**          | 1. Usuário/Psicólogo recebem código de verificação no e-mail. <br> 2. Usuário/Psicólogo confirmam o código. <br> 3. Sistema recebe que o código foi validado. <br> 4. Sistema cria a conta do usuário/psicólogo. |
