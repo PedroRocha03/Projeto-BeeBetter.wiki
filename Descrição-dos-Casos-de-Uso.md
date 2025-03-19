@@ -63,6 +63,20 @@
 | **Fluxo Secundário [FS001]** | 1. Sistema atualiza para solicitação aceita. <br> 2. Usuário recebe aviso de solicitação aceita.  |
 | **Fluxo Secundário [FS002]** | 1. Sistema atualiza para solicitação rejeitada. <br> 2. Usuário recebe aviso de solicitação rejeitada. |
 
+## UC-07 - Solicitar cadastro
+
+| **Identificação**            | UC-07 - Solicitar cadastro                                                                 |
+| ---------------------------- | ---------------------------------------------------------------------------------------- |
+| **Função**                   | Solicitar cadastro no aplicativo                                                        |
+| **Atores**                   | Usuário, Psicólogo                                                                     |
+| **Pré-condição**             | Não possuir cadastro no aplicativo                                                      |
+| **Pós-condição**             | Enviar código de verificação no e-mail do usuário/solicitar CRP do psicólogo           |
+| **Fluxo Principal**          | 1. Usuário/Psicólogo selecionam opção para se cadastrar. <br> 2. Sistema faz uma busca de acordo com o e-mail solicitado. <br> 3. Sistema verifica se o usuário já existe ou não. [FS001] <br> 4. Sistema verifica que o usuário não existe. [FS002] [FS003] |
+| **Fluxo Secundário [FS001]** | 1. Sistema verifica que o usuário já existe. <br> 2. Usuário/Psicólogo recebe aviso de usuário já existente. |
+| **Fluxo Secundário [FS002]** | 1. Caso seja usuário, envia código de verificação no e-mail. <br> 2. Redireciona para UC-09. |
+| **Fluxo Secundário [FS003]** | 1. Caso seja psicólogo, solicita CRP do mesmo. <br> 2. Redireciona para UC-08. |
+
+
 ## UC-08 - Verificar CRP
 
 | **Identificação**            | UC-08 - Verificar CRP                                                                     |
