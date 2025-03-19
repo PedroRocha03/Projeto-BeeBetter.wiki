@@ -40,3 +40,13 @@
 | **Pré-condição**  | Comunidade possuir pelo menos uma postagem por um psicólogo                                     |
 | **Pós-condição**  | Usuário pode solicitar um chat com o psicólogo                                                  |
 | **Fluxo Principal** | 1. Usuário acessa perfil da postagem destacada. <br> 2. Sistema obtém o perfil do psicólogo por um ID. <br> 3. Sistema retorna o perfil do psicólogo para o usuário. <br> 4. Redireciona para UC-05.|
+
+## UC-05 - Solicitar início de chat
+
+| **Identificação**  | UC-05 - Solicitar início de chat                                                                   |
+| ------------------ | ------------------------------------------------------------------------------------------------ |
+| **Função**         | Usuário pede solicitação de chat com psicólogo                                                   |
+| **Atores**        | Usuário                                                                                           |
+| **Pré-condição**  | -                                                                                                |
+| **Pós-condição**  | Psicólogo recebe solicitação de chat                                                              |
+| **Fluxo Principal** | 1. Usuário solicita chat com o psicólogo desejado. <br> 2. Sistema obtém o ID do psicólogo e do usuário. <br> 3. Sistema cria a solicitação de chat. <br> 4. Sistema envia solicitação para o psicólogo, de acordo com o seu ID. <br> 5. Redireciona para UC-06. |
