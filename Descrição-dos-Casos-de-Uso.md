@@ -1,1 +1,10 @@
-a
+## UC-01 - Criar comunidade
+
+| **Identificação**            | UC-01 - Criar comunidade                                                                                                                                                                   |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Função**                   | Criar comunidades no aplicativo                                                                                                                                                          |
+| **Atores**                   | Usuário, Psicólogo                                                                                                                                                                        |
+| **Pré-condição**             | -                                                                                                                                                                                        |
+| **Pós-condição**             | Comunidade criada com sucesso e disponível no aplicativo                                                                                                                                |
+| **Fluxo Principal**          | 1. Usuário/Psicólogo seleciona a opção de criar comunidade. <br> 2. Usuário/Psicólogo criam nome e escolhem o tema da comunidade. <br> 3. Sistema registra a comunidade no aplicativo. [FS001] <br> 4. Sistema notifica usuário/psicólogo da criação da comunidade com sucesso. |
+| **Fluxo Secundário [FS001]** | Caso seja uma comunidade criada por um psicólogo, o sistema irá destacar a mesma.                                                                                                        |
