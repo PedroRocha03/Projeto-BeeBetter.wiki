@@ -9,9 +9,9 @@
 | **Fluxo Principal**          | 1. Usuário/Psicólogo seleciona a opção de criar comunidade. <br> 2. Usuário/Psicólogo criam nome e escolhem o tema da comunidade. <br> 3. Sistema registra a comunidade no aplicativo. [FS001] <br> 4. Sistema notifica usuário/psicólogo da criação da comunidade com sucesso. |
 | **Fluxo Secundário [FS001]** | Caso seja uma comunidade criada por um psicólogo, o sistema irá destacar a mesma.                                                                                                        |
 
-## UC-01 - Criar Postagem
+## UC-02 - Criar Postagem
 
-| **Identificação**            | UC-01 - Criar Postagem                                                                                                                                                                   |
+| **Identificação**            | UC-02 - Criar Postagem                                                                                                                                                                   |
 | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Função**                   | Criar postagens em comunidades                                                                                                                                                        |
 | **Atores**                   | Usuário, Psicólogo                                                                                                                                                                    |
