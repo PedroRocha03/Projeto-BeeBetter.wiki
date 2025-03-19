@@ -50,3 +50,15 @@
 | **Pré-condição**  | -                                                                                                |
 | **Pós-condição**  | Psicólogo recebe solicitação de chat                                                              |
 | **Fluxo Principal** | 1. Usuário solicita chat com o psicólogo desejado. <br> 2. Sistema obtém o ID do psicólogo e do usuário. <br> 3. Sistema cria a solicitação de chat. <br> 4. Sistema envia solicitação para o psicólogo, de acordo com o seu ID. <br> 5. Redireciona para UC-06. |
+
+## UC-06 - Responder solicitação de chat
+
+| **Identificação**            | UC-06 - Responder solicitação de chat                                                                 |
+| ---------------------------- | --------------------------------------------------------------------------------------------------- |
+| **Função**                   | Psicólogo responde solicitação de chat                                                             |
+| **Atores**                   | Psicólogo                                                                                          |
+| **Pré-condição**             | Psicólogo receber uma solicitação de chat                                                          |
+| **Pós-condição**             | Chat entre usuário e psicólogo inicia                                                              |
+| **Fluxo Principal**          | 1. Psicólogo recebe solicitação de chat. <br> 2. Psicólogo tem opção de aceitar ou rejeitar. <br> 3. Sistema atualiza solicitação de acordo com a escolha do psicólogo. [FS001] [FS002] |
+| **Fluxo Secundário [FS001]** | 1. Sistema atualiza para solicitação aceita. <br> 2. Usuário recebe aviso de solicitação aceita.  |
+| **Fluxo Secundário [FS002]** | 1. Sistema atualiza para solicitação rejeitada. <br> 2. Usuário recebe aviso de solicitação rejeitada. |
