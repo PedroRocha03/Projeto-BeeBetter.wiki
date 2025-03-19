@@ -62,3 +62,15 @@
 | **Fluxo Principal**          | 1. Psicólogo recebe solicitação de chat. <br> 2. Psicólogo tem opção de aceitar ou rejeitar. <br> 3. Sistema atualiza solicitação de acordo com a escolha do psicólogo. [FS001] [FS002] |
 | **Fluxo Secundário [FS001]** | 1. Sistema atualiza para solicitação aceita. <br> 2. Usuário recebe aviso de solicitação aceita.  |
 | **Fluxo Secundário [FS002]** | 1. Sistema atualiza para solicitação rejeitada. <br> 2. Usuário recebe aviso de solicitação rejeitada. |
+
+## UC-08 - Verificar CRP
+
+| **Identificação**            | UC-08 - Verificar CRP                                                                     |
+| ---------------------------- | ---------------------------------------------------------------------------------------- |
+| **Função**                   | Verificar CRP fornecido pelo psicólogo                                                  |
+| **Atores**                   | API de Verificação de CRP                                                               |
+| **Pré-condição**             | Psicólogo possuir CRP                                                                   |
+| **Pós-condição**             | Enviar código de verificação no e-mail do psicólogo                                    |
+| **Fluxo Principal**          | 1. Psicólogo envia seu CRP. <br> 2. API faz a verificação do CRP. <br> 3. Sistema recebe os dados do CRP. <br> 4. Sistema verifica se o CRP é válido ou não. [FS001] [FS002] |
+| **Fluxo Secundário [FS001]** | 1. Sistema verifica que o CRP é inválido. <br> 2. Psicólogo recebe aviso de CRP inválido. |
+| **Fluxo Secundário [FS002]** | 1. Sistema verifica que o CRP é válido. <br> 2. Sistema envia código de verificação por e-mail. <br> 3. Redireciona para UC-09. |
