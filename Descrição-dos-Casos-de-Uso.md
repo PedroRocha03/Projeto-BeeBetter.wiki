@@ -31,3 +31,12 @@
 | **Fluxo Principal**          | 1. Usuário/Psicólogo seleciona opção de comentar em uma postagem. <br> 2. Sistema publica o comentário na postagem. [FS001] <br> 3. Sistema notifica usuário/psicólogo da publicação do comentário na postagem com sucesso. |
 | **Fluxo Secundário [FS001]** | Caso seja um comentário criado por um psicólogo, o sistema irá destacar o mesmo.                                                                                                 |
 
+## UC-04 - Acessar perfil da postagem
+
+| **Identificação**  | UC-04 - Acessar perfil da postagem                                                                 |
+| ------------------ | ------------------------------------------------------------------------------------------------ |
+| **Função**         | Usuário acessa perfil do psicólogo que criou a postagem destacada                               |
+| **Atores**        | Usuário, Psicólogo                                                                              |
+| **Pré-condição**  | Comunidade possuir pelo menos uma postagem por um psicólogo                                     |
+| **Pós-condição**  | Usuário pode solicitar um chat com o psicólogo                                                  |
+| **Fluxo Principal** | 1. Usuário acessa perfil da postagem destacada. <br> 2. Sistema obtém o perfil do psicólogo por um ID. <br> 3. Sistema retorna o perfil do psicólogo para o usuário. |
