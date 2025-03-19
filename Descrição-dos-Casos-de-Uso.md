@@ -17,6 +17,6 @@
 | **Atores**                   | Usuário, Psicólogo                                                                                                                                                                    |
 | **Pré-condição**             | Estar dentro de uma comunidade                                                                                                                                                       |
 | **Pós-condição**             | Postagens podem ser comentadas por outras pessoas que usam o aplicativo                                                                                                              |
-| **Fluxo Principal**          | 1. Usuário/Psicólogo seleciona opção de criar uma postagem. <br> 2. Sistema registra a postagem na comunidade. [FS001] <br> 3. Sistema notifica usuário/psicólogo da criação da postagem com sucesso. |
+| **Fluxo Principal**          | 1. Usuário/Psicólogo seleciona opção de criar uma postagem. <br> 2. Sistema publica a postagem na comunidade. [FS001] <br> 3. Sistema notifica usuário/psicólogo da publicação da postagem com sucesso. |
 | **Fluxo Secundário [FS001]** | Caso seja uma postagem criada por um psicólogo, o sistema irá destacar a mesma.                                                                                                      |
 
