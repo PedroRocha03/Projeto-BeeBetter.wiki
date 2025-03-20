@@ -1,6 +1,8 @@
-RN01 - <br>
-RN02 - <br>
-RN03 - <br>
-RN04 - <br>
-RN05 - <br>
-RN06 - <br>
+RN01 - Psicólogos e psiquiatras precisam fornecer o número de registro profissional (CRP ou CRM) para poder se cadastrar no sistema. <br>
+RN02 - A IA do sistema classifica postagens como “apropriadas”, “suspeitas” ou “inadequadas”. Postagens consideradas “inadequadas” são bloqueadas automaticamente e revisadas por moderadores humanos.<br>
+RN03 - Apenas usuários com um histórico positivo na plataforma (exemplo: sem postagens bloqueadas nos últimos 3 meses) podem criar comunidades. Comunidades devem ter um moderador responsável. <br>
+RN04 - O usuário deve pagar uma taxa simbólica para excluir a conta, como uma forma de evitar exclusões impulsivas e proteger a comunidade. Após a solicitação de exclusão, há um período de carência de 7 dias para o usuário reverter a decisão. <br>
+RN05 - Todos os dados do usuário devem ser criptografados antes de serem armazenados. O sistema não permite capturas de tela dentro do aplicativo em seções sensíveis, como conversas com psicólogos. <br>
+RN06 - Conteúdos que contenham palavras-chave proibidas definidas por psicólogos e moderadores podem ser bloqueados. Usuários reincidentes na publicação de conteúdo inadequado podem ter a conta suspensa temporariamente. <br>
+RN07 - Menores de 18 anos devem ter autorização de um responsável para acessar a plataforma. Algumas funcionalidades, como o chat com profissionais, podem exigir consentimento adicional. <br>
+RN08 - A IA pode ser ativada para monitorar e limitar o uso de aplicativos que promovem estímulos rápidos de dopamina, como redes sociais (TikTok, Instagram, Facebook) e aplicativos de apostas. O usuário pode configurar um tempo máximo diário para esses aplicativos. Após atingir o limite, o acesso será bloqueado temporariamente.
