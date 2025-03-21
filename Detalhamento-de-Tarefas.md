@@ -34,7 +34,7 @@
 
 | **Nome da Tarefa**   | Solicitar Cadastro de Usuário |
 |----------------------|------------------|
-| **Dados de Entrada**         | Informações do usuário: nome, e-mail e senha                                                                       |
+| **Dados de Entrada**         | Informações do usuário: nome, e-mail e senha|
 | **Passo a Passo**    | 1. O usuário solicita cadastro. <br> 2. O usuário preenche e envia o formulário de cadastro com seus dados (nome completo, e-mail, senha). <br> 3. O sistema recebe os dados e verifica se já existe um usuário cadastrado com o mesmo e-mail. <br> 4. O sistema envia um código de verificação para o e-mail informado pelo usuário. <br> 5. O usuário insere o código de verificação recebido em seu e-mail no campo indicado. <br> 6. O sistema valida o código de verificação informado pelo usuário <br> 7. O sistema confirma ao usuário a criação da conta e finaliza o processo de cadastro. |
 | **Dados de Saída**   | Conta criada|
 
