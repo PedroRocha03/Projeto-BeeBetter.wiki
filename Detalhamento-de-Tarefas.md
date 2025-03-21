@@ -26,7 +26,7 @@
 
 | **Nome da Tarefa**   | Solicitar Cadastro de Psicólogo |
 |----------------------|------------------|
-| **Dados de Entrada** | Informações do psicólogo (nome, e-mail, senha, número do CRP)|
+| **Dados de Entrada** | Conteúdo da postagem (texto, imagem, vídeo) |
 | **Passo a Passo**    | 1. O psicólogo solicita o cadastro. <br> 2. O psicólogo preenche e envia o formulário de cadastro com seus dados (nome completo, e-mail, senha, número do CRP). <br> 3. O sistema recebe os dados e verifica se já existe um usuário cadastrado com o mesmo e-mail. <br> 4. O sistema envia o CRP informado para a API do CRP, solicitando a validação. <br> 5. A API do CRP verifica a validade do número CRP <br> 6. O sistema encaminha um código de verificação para o e-mail informado pelo psicólogo. <br> 7. O psicólogo insere o código de verificação recebido em seu e-mail no campo indicado. <br> 8. O sistema valida o código de verificação inserido <br> 9. O sistema confirma ao psicólogo a criação da conta e finaliza o processo de cadastro. |
 | **Dados de Saída**   | Conta criada|
 
