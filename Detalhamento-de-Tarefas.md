@@ -9,6 +9,6 @@
 
 | **Nome da Tarefa**   | Criar Postagem |
 |----------------------|------------------|
-| **Dados de Entrada** | Conteúdo da postagem (texto, imagem, vídeo, etc.) |
+| **Dados de Entrada** | Conteúdo da postagem (texto, imagem, vídeo) |
 | **Passo a Passo**    | 1. O usuário/psicólogo seleciona a opção de criar postagem no sistema. <br> 2. O usuário/psicólogo insere o conteúdo da postagem. <br> 3. O sistema publica a postagem. <br> 4. O sistema verifica se o autor da postagem é um psicólogo. <br> 5. Se for um psicólogo, a postagem é destacada. <br> 6. O sistema confirma a publicação para o usuário/psicólogo. |
-| **Dados de Saída**   | Postagem publicada e disponível para visualização. Se for de um psicólogo, a postagem será destacada. |
+| **Dados de Saída**   | Postagem publicada|
