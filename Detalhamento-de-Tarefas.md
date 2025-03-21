@@ -1,4 +1,4 @@
-##Criar Comunidade##
+#Criar Comunidade
 | **Nome da Tarefa**   | Criar Comunidade |
 |----------------------|------------------|
 | **Dados de Entrada** | Nome da comunidade, Tema da comunidade |
