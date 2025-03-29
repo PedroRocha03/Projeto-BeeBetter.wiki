@@ -62,3 +62,20 @@ Tipo de interação →  Média e Complexa → 5 <br/>
 Complexidade RNs → Simples → 1 <br/>
 Número de Entidades → Média → Psicólogo, Usuário → 2 <br/>
 Manipulação de Dados → Complexa → 3 <br/>
+
+## Tabela de PUCS
+
+
+UC | Tipo de interação | Regras de Negocio | Entidades | Tipos de Manipulação | Total PNAs | Coeficiente | DA | PUC
+-- | -- | -- | -- | -- | -- | -- | -- | --
+UC-01 - Criar Comunidade | 5 | 1 | 1 | 2 | 9 | 1 | 18 | 4.5 → 5
+UC-02 - Criar Postagem | 5 | 2 | 2 | 2 | 11 | 1 | 18 | 5.5 → 6
+UC-03 - Criar Comentário | 5 | 2 | 3 | 2 | 12 | 1 | 18 | 6.0 → 6
+UC-04 - Acessar Perfil da postagem | 5 | 1 | 2 | 1 | 9 | 1 | 18 | 4.5 → 5
+UC-05 - Solicitar inicio de chat | 5 | 2 | 2 | 2 | 11 | 1 | 18 | 5.5 → 6
+UC-06 - Responder solicitação de chat | 5 | 1 | 2 | 3 | 11 | 1 | 18 | 5.5 → 6
+UC-07 - Solicitar Cadastro | 5 | 2 | 2 | 2 | 11 | 1 | 18 | 5.5 → 6
+UC-08 Verificar CRP | 5 | 2 | 1 | 2 | 10 | 1 | 18 | 5.0 → 5
+UC-09 Confirmar código de verificação | 5 | 1 | 2 | 3 | 11 | 1 | 18 | 5.5 → 6
+TOTAL PUCS |   |   |   |   |   |   |   | 51
+
