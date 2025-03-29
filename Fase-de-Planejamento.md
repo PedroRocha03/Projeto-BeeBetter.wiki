@@ -79,3 +79,21 @@ UC-08 Verificar CRP | 5 | 2 | 1 | 2 | 10 | 1 | 18 | 5.0 → 5
 UC-09 Confirmar código de verificação | 5 | 1 | 2 | 3 | 11 | 1 | 18 | 5.5 → 6
 TOTAL PUCS |   |   |   |   |   |   |   | 51
 
+## Levantamento de custos e dias de trabalho
+
+Produtividade → 20h/PUC <br/>
+
+Jornada → 8 horas <br/>
+
+Custo → R$ 70,00/h <br/>
+
+Equipe → 4 pessoas <br/>
+
+Horas Totais → 51 * 20 = 1020h <br/>
+
+Horas por dia → 4 * 8 = 32h <br/>
+
+Dias de trabalho → 1020 / 32 = 32 Dias <br/>
+
+Custo total → 1020 * 70.00 = R$ 71400,00 <br/>
+
