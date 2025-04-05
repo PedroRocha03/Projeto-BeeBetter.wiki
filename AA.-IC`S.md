@@ -2,13 +2,14 @@
 
 Item | Justificativa
 -- | --
-Canvas | Documento estratégico que orienta o projeto desde o início. Serve como base para decisões e pode evoluir conforme o entendimento do problema amadurece.
-Diagrama To Be | Representa a visão futura do sistema com base nas necessidades levantadas. Direciona a construção da solução e pode ser ajustado durante o projeto.
-Casos de Uso | Detalham os comportamentos esperados do sistema a partir das interações com os usuários. São essenciais para o desenvolvimento e testes.
-Regras de Negócio | Definem diretrizes e condições que devem ser respeitadas pelo sistema. São fundamentais para garantir conformidade com os objetivos do projeto.
-Requisitos Não Funcionais | Estabelecem critérios de qualidade, segurança, desempenho e outros aspectos técnicos. Precisam ser controlados e validados ao longo do projeto.
-Planejamento (PUCS) | Documenta escopo, prazos, custos e recursos. É atualizado conforme o andamento do projeto e ajuda na tomada de decisões.
-Análise de Riscos | Identifica possíveis problemas que podem impactar o projeto. Deve ser constantemente revisada e monitorada.
-Backlog do Produto | Lista priorizada das funcionalidades previstas para o sistema. Serve de base para a organização e planejamento das entregas.
-Histórias de Usuário | Descrevem funcionalidades sob a ótica do usuário final. São utilizadas no planejamento, desenvolvimento e testes do sistema.
-Cronograma Gantt | Representação do planejamento macro do projeto com prazos definidos. Quando mantido como artefato documentado, deve ser versionado.
+Canvas | Documento que sintetiza a proposta do projeto, ajudando a alinhar os objetivos, os envolvidos e o valor a ser entregue. Serve como base para tomada de decisões ao longo do projeto.
+Diagrama To Be | Representa a visão futura do sistema que será construído. É uma referência importante para a equipe durante as etapas de implementação e validação.
+Casos de Uso | Detalham as interações dos usuários com o sistema. Fundamentam a construção de funcionalidades e servem de base para testes e validações.
+Regras de Negócio | Consolidam as condições e restrições que devem ser seguidas pelo sistema. São essenciais para garantir que o funcionamento atenda às necessidades reais do negócio.
+Requisitos Não Funcionais | Estabelecem critérios como desempenho, segurança e usabilidade. Têm impacto direto na arquitetura do sistema e precisam ser controlados com atenção.
+Planejamento (PUCS) | Documento que organiza prazos, escopo, custo e qualidade do projeto. É utilizado como referência para acompanhar a evolução e eventuais ajustes.
+Análise de Riscos | Identifica possíveis problemas que podem afetar o andamento do projeto. Ajuda a equipe a antecipar e mitigar impactos negativos.
+Backlog do Produto | Lista priorizada das funcionalidades previstas. Direciona o trabalho da equipe e é constantemente revisado conforme o projeto evolui.
+Histórias de Usuário | Descrições simples e objetivas das funcionalidades sob a perspectiva do usuário. Auxiliam na comunicação entre as partes envolvidas e no planejamento das entregas.
+Cronograma Gantt | Representa visualmente o planejamento das atividades ao longo do tempo. Quando documentado e versionado, serve como referência para controle de prazos.
+
