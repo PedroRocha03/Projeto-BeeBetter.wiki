@@ -44,10 +44,10 @@ Manipulação de Dados → Complexo → 3 <br/>
 
 ### UC-07 - Solicitar Cadastro
 
-Tipo de interação →  Média e Complexa → 5
-Complexidade RNs → Média → 2
-Número de Entidades → Média → Usuário, Psicólogo → 2
-Manipulação de Dados → Médio → 2
+Tipo de interação →  Média e Complexa → 5 <br/>
+Complexidade RNs → Média → 2 <br/>
+Número de Entidades → Média → Usuário, Psicólogo → 2 <br/>
+Manipulação de Dados → Médio → 2 <br/>
 
 ### UC-08 Verificar CRP
 
