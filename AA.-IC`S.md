@@ -12,6 +12,10 @@ Análise de Riscos | Identifica possíveis problemas que podem afetar o andament
 Backlog do Produto | Lista priorizada das funcionalidades previstas. Direciona o trabalho da equipe e é constantemente revisado conforme o projeto evolui.
 Histórias de Usuário | Descrições simples e objetivas das funcionalidades sob a perspectiva do usuário. Auxiliam na comunicação entre as partes envolvidas e no planejamento das entregas.
 Cronograma Gantt | Representa visualmente o planejamento das atividades ao longo do tempo. Quando documentado e versionado, serve como referência para controle de prazos.
+Quadro Kanban | Ferramenta de gestão visual utilizada para acompanhar o andamento das tarefas. Quando versionado e mantido como artefato de planejamento, torna-se um registro relevante do progresso e das prioridades do projeto.
+
+
+
 
 ## Organização das IC's
 
