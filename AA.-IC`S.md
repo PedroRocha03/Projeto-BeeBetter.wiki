@@ -17,9 +17,12 @@ Quadro Kanban | Ferramenta de gestão visual utilizada para acompanhar o andamen
 
 
 
-## Organização das IC's
+## Controle de mudanças das IC's
 
-Todos os Itens de Configuração (ICs) estão armazenados e documentados diretamente na Wiki do repositório no GitHub. Eles estão organizados por tópicos e podem ser acessados e versionados por meio do histórico de edições da própria Wiki.
+As alterações nos ICs são feitas na própria Wiki, com o GitHub registrando automaticamente quem fez, quando fez e o que foi alterado, garantindo rastreabilidade e controle da evolução dos documentos.
 
+## Versionamento das IC's
+
+O versionamento dos ICs é feito pela própria Wiki, que registra um histórico completo de edições, permitindo comparar e restaurar versões anteriores. Isso elimina a necessidade de ferramentas externas e garante um acompanhamento prático e organizado do projeto.
 
 
