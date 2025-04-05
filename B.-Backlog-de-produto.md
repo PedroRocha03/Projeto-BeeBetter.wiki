@@ -21,6 +21,7 @@ HU16 | Como psicólogo, eu quero enviar uma mensagem no chat de um usuário para
 HU17 | Como usuário dono do comentário, eu quero excluir um comentário para que ele não seja mais visto por outros usuários | Alta
 HU18 | Como dono de uma comunidade, eu quero excluir um comentário de um usuário para que não seja mais visto por outros usuários | Alta
 HU19 | Como usuário, eu quero acessar o perfil de um psicólogo para ver os detalhes de seu perfil | Alta
+HU20 | Como psicólogo, eu quero aceitar ou recusar uma solicitação de chat de um usuário para iniciar ou não uma conversa | Alta
 
 # Critério de Aceitação (Gherkin)
 
