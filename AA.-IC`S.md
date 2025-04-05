@@ -2,7 +2,7 @@
 
 Item | Justificativa
 -- | --
-Canvas | Documento que sintetiza a proposta do projeto, ajudando a alinhar os objetivos, os envolvidos e o valor a ser entregue. Serve como base para tomada de decisões ao longo do projeto.
+Canvas | Documento que resume a proposta do projeto, ajudando a alinhar os objetivos, os envolvidos e o valor a ser entregue. Serve como base para tomada de decisões ao longo do projeto.
 Diagrama To Be | Representa a visão futura do sistema que será construído. É uma referência importante para a equipe durante as etapas de implementação e validação.
 Casos de Uso | Detalham as interações dos usuários com o sistema. Fundamentam a construção de funcionalidades e servem de base para testes e validações.
 Regras de Negócio | Consolidam as condições e restrições que devem ser seguidas pelo sistema. São essenciais para garantir que o funcionamento atenda às necessidades reais do negócio.
