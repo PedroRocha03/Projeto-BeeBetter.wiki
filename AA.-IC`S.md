@@ -13,3 +13,9 @@ Backlog do Produto | Lista priorizada das funcionalidades previstas. Direciona o
 Histórias de Usuário | Descrições simples e objetivas das funcionalidades sob a perspectiva do usuário. Auxiliam na comunicação entre as partes envolvidas e no planejamento das entregas.
 Cronograma Gantt | Representa visualmente o planejamento das atividades ao longo do tempo. Quando documentado e versionado, serve como referência para controle de prazos.
 
+## Organização das IC's
+
+Todos os Itens de Configuração (ICs) estão armazenados e documentados diretamente na Wiki do repositório no GitHub. Eles estão organizados por tópicos e podem ser acessados e versionados por meio do histórico de edições da própria Wiki.
+
+
+
