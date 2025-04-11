@@ -26,7 +26,7 @@
 ## Camadas de Serviços
 
 ### Criar Conta
-![image](https://github.com/user-attachments/assets/12047f53-fd2d-4036-a9e3-2f7f5a37f35d)
+![image](https://github.com/user-attachments/assets/4fb4afed-deeb-46e2-83aa-c999ec382385)
 
 ### Registrar Comunidade
 ![image](https://github.com/user-attachments/assets/c3657049-0d4a-4a01-bcb9-fe9db13e6cd0)
