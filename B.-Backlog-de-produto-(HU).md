@@ -45,6 +45,8 @@ HU15 | Dado que o usuário está autenticado no BeeBetter e acessa a página do 
 HU16 | Dado que o psicólogo está autenticado no BeeBetter e acessa a página do usuário, quando ele escreve uma mensagem no campo de chat e clica no botão de enviar, então a mensagem é enviada com sucesso e fica disponível para o usuário responder em tempo real.
 HU17 | Dado que o usuário é dono do comentário e acessa a página da postagem quando ele seleciona a opção de excluir comentário e confirma a exclusão, então o comentário é removido do sistema e não pode mais ser visto por outros usuários.
 HU18 | Dado que o usuário é dono da comunidade e acessa a página da postagem quando ele seleciona a opção de excluir um comentário de um membro e confirma a exclusão, então o comentário é removido do sistema e não pode mais ser visto por outros usuários.
+HU19 | Dado que o usuário clica em um perfil de um psicólogo, então ele é redirecionado para a página de perfil do psicólogo e pode visualizar seus detalhes, como nome, especialidades e descrição profissional.  
+HU20 | Dado que o psicólogo acessa a lista de solicitações de chat, quando ele seleciona uma solicitação e escolhe aceitar ou recusar, então a solicitação é atualizada de acordo com sua escolha e o usuário é notificado sobre a decisão.  
 
 
 
