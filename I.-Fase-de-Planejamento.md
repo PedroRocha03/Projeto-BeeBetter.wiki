@@ -99,3 +99,5 @@ Custo total → 1020 * 70.00 = R$ 71400,00 <br/>
 
 Custo total + 20% → R$ 85680,00
 
+Dias de Trabalho + 20% → 39 dias
+
