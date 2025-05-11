@@ -3,63 +3,63 @@
 ### UC-01 - Criar Comunidade
 
 Tipo de Interação → Média e Complexa → Interface de Usuário e API → 5 <br/>
-Complexidade RNs → Simples → 1 <br/>
+Complexidade RNs → Simples → RN03 → 1 <br/>
 Número de Entidades → Simples → Comunidade → 1 <br/>
 Manipulação de Dados → Média → Criação de Comunidade → 2 <br/>
 
 ### UC-02 - Criar Postagem
 
 Tipo de interação → Média e Complexa → 5 <br/>
-Complexidade RNs → Média → 2 <br/>
+Complexidade RNs → Média → RN06, RN09 → 2 <br/>
 Número de Entidades → Média → Postagem e Comunidade → 2 <br/>
 Manipulação de Dados → Média → 2 <br/>
 
 ### UC-03 - Criar Comentário
 
 Tipo de interação → Média e Complexa → 5 <br/>
-Complexidade RNs → Média → 2 <br/>
+Complexidade RNs → Média → RN06, RN09  → 2 <br/>
 Número de Entidades → Média → Comentário, Postagem e Comunidade → 2 <br/>
 Manipulação de Dados →Média → 2 <br/>
 
 ### UC-04 - Acessar Perfil da postagem
 
 Tipo de interação → Média e Complexa → 5 <br/>
-Complexidade RNs → Simples → 1 <br/>
+Complexidade RNs → Simples → RN05 → 1 <br/>
 Número de Entidades → Postagem e Psicólogo → 2 <br/>
 Manipulação de Dados → Simples → 1 <br/>
 
 ### UC-05 - Solicitar Início de Chat
 
 Tipo de interação →  Média e Complexa → 5 <br/>
-Complexidade RNs → Média → 2 <br/>
+Complexidade RNs → Média → RN05, RN07 → 2 <br/>
 Número de Entidades → Média → Usuário, Psicólogo, Chat → 2 <br/>
 Manipulação de Dados → Média → 2 <br/>
 
 ### UC-06 - Responder solicitação de chat
 
 Tipo de interação →  Média e Complexa → 5 <br/>
-Complexidade RNs → Simples → 1 <br/>
+Complexidade RNs → Simples → RN05 → 1 <br/>
 Número de Entidades → Média → Usuário, Psicólogo, Chat → 2 <br/>
 Manipulação de Dados → Complexo → 3 <br/>
 
 ### UC-07 - Solicitar Cadastro
 
 Tipo de interação →  Média e Complexa → 5 <br/>
-Complexidade RNs → Média → 2 <br/>
+Complexidade RNs → Média → RN01, RN07, RN05 → 2 <br/>
 Número de Entidades → Média → Usuário, Psicólogo → 2 <br/>
 Manipulação de Dados → Médio → 2 <br/>
 
 ### UC-08 Verificar CRP
 
 Tipo de interação →  Média e Complexa → 5 <br/>
-Complexidade RNs → Média → 2 <br/>
+Complexidade RNs → Média → RN01, RN05 → 2 <br/>
 Número de Entidades → Simples → Psicólogo → 1 <br/>
 Manipulação de Dados → Médio → 2 <br/>
 
 ### UC-09 - Confirmar Código de Verificação
 
 Tipo de interação →  Média e Complexa → 5 <br/>
-Complexidade RNs → Simples → 1 <br/>
+Complexidade RNs → Simples → RN05 → 1 <br/>
 Número de Entidades → Média → Psicólogo, Usuário → 2 <br/>
 Manipulação de Dados → Complexa → 3 <br/>
 
