@@ -5,5 +5,112 @@
 
 # Políticas e SLAs
 
+## Comunidade
+
+### Políticas de Serviço
+- Controle de acesso por RBAC.
+- Logs de atividades mantidos.
+- Criptografia de dados em trânsito e repouso.
+
+### SLAs
+- Uptime mínimo garantido: 99,9%.
+- Frontend deve carregar em até 2 segundos.
+- Backend deve responder 95% das requisições em até 500ms.
+- Taxa de sucesso das APIs ≥ 99,5%.
+
+---
+
+## Postagem
+
+### Políticas de Serviço
+- Limite de 5 postagens por hora por usuário.
+- Dados protegidos com TLS 1.2+ e AES-256.
+- Logs mantidos para auditoria.
+
+### SLAs
+- Taxa de sucesso das APIs ≥ 99,5%.
+- Backend responde em até 500ms (95% das vezes).
+
+---
+
+## Comentário
+
+### Políticas de Serviço
+- Limite de 20 comentários por hora por usuário.
+- Criptografia em trânsito e repouso.
+- Controle de acesso por RBAC.
+- Logs mantidos para auditoria.
+
+### SLAs
+- Backend responde em até 500ms (95% das vezes).
+- Taxa de sucesso das APIs ≥ 99,5%.
+
+---
+
+## Psicólogo
+
+### Políticas de Serviço
+- Verificação obrigatória via API do CRP.
+- Controle de acesso por RBAC.
+- Dados criptografados.
+
+### SLAs
+- Integração com Consulta CRP com tempo de resposta até 3s.
+- Uptime mínimo de 99,9%.
+- Suporte a 10.000 conexões simultâneas.
+- Autoescalabilidade na AWS.
+
+---
+
+## Chat
+
+### Políticas de Serviço
+- Limite de 50 mensagens por hora por par de usuários.
+- Dados criptografados com TLS 1.2+ e AES-256.
+- Controle por RBAC.
+- Logs de mensagens importantes mantidos.
+
+### SLAs
+- Latência máxima de 1 segundo na fila de mensagens.
+- Taxa de sucesso das APIs ≥ 99,5%.
+- Monitoramento ativo com alertas em falhas.
+
+---
+
+## Usuário
+
+### Políticas de Serviço
+- Autenticação por e-mail/senha e JWT.
+- Dados pessoais não compartilhados com terceiros.
+- Controle de acesso via RBAC.
+
+### SLAs
+- Suporte por e-mail/formulário com resposta em até 24h úteis.
+- Incidentes críticos respondidos em até 4h úteis.
+
+---
+
+## Autenticação
+
+### Políticas de Serviço
+- Autenticação com e-mail/senha e geração de JWT.
+- Dados trafegam com TLS 1.2+ e são armazenados com AES-256.
+
+### SLAs
+- Backend responde em até 500ms (95% das vezes).
+- Taxa de sucesso das APIs ≥ 99,5%.
+
+---
+
+## Verificação de CRP
+
+### Políticas de Serviço
+- Verificação automática via integração com a API do CRP.
+- Comunicação segura com autenticação obrigatória.
+
+### SLAs
+- Tempo máximo de resposta da API: 3 segundos.
+- Monitoramento com alertas em falhas consecutivas.
+
 # Diagramas de realização
 
