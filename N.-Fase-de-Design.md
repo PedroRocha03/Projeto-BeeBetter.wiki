@@ -112,5 +112,18 @@
 - Tempo máximo de resposta da API: 3 segundos.
 - Monitoramento com alertas em falhas consecutivas.
 
+---
+
+## Notificação
+
+### Políticas de Serviço
+- Notificações enviadas somente para eventos autorizados (ex: novas mensagens, respostas, alertas do sistema).
+- Dados das notificações criptografados em trânsito (TLS 1.2+).
+
+### SLAs
+- Tempo máximo para envio após evento gerador: até 2 segundos.
+- Backend responde solicitações de notificação em até 500ms (95% das vezes).
+
+
 # Diagramas de realização
 
