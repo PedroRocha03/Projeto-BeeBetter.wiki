@@ -1,5 +1,5 @@
 # Esquemas de mensagens
-![Untitled Diagram (1) (2)](https://github.com/user-attachments/assets/3b47e8b8-a385-4563-bc22-20d87acd8201)
+![Untitled Diagram (1) (2) (2)](https://github.com/user-attachments/assets/8e183d25-d937-4255-90af-6de55c140764)
 
 # Interfaces dos serviços
 
