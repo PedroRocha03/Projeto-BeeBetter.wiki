@@ -2,7 +2,7 @@
 ![Untitled Diagram (1) (2) (2)](https://github.com/user-attachments/assets/8e183d25-d937-4255-90af-6de55c140764)
 
 # Interfaces dos serviços
-![Diagrama sem nome (1)](https://github.com/user-attachments/assets/34c4543c-c589-43de-91b7-1a10d2526005)
+![Diagrama sem nome (2)](https://github.com/user-attachments/assets/a95a4426-eeff-4ed1-b290-599ee0d559d7)
 
 # Políticas e SLAs
 
