@@ -14,7 +14,6 @@
 
 ### SLAs
 - Uptime mínimo garantido: 99,9%.
-- Frontend deve carregar em até 2 segundos.
 - Backend deve responder 95% das requisições em até 500ms.
 - Taxa de sucesso das APIs ≥ 99,5%.
 
@@ -23,7 +22,7 @@
 ## Postagem
 
 ### Políticas de Serviço
-- Limite de 5 postagens por hora por usuário.
+- Limite de 10 postagens por hora por usuário.
 - Dados protegidos com TLS 1.2+ e AES-256.
 - Logs mantidos para auditoria.
 
@@ -36,7 +35,7 @@
 ## Comentário
 
 ### Políticas de Serviço
-- Limite de 20 comentários por hora por usuário.
+- Limite de 30 comentários por hora por usuário.
 - Criptografia em trânsito e repouso.
 - Controle de acesso por RBAC.
 - Logs mantidos para auditoria.
@@ -51,21 +50,21 @@
 
 ### Políticas de Serviço
 - Verificação obrigatória via API do CRP.
-- Controle de acesso por RBAC.
-- Dados criptografados.
+- Autenticação por e-mail/senha e JWT.
+- Dados pessoais não compartilhados com terceiros.
+- Controle de acesso via RBAC.
 
 ### SLAs
 - Integração com Consulta CRP com tempo de resposta até 3s.
-- Uptime mínimo de 99,9%.
-- Suporte a 10.000 conexões simultâneas.
-- Autoescalabilidade na AWS.
+- Suporte por e-mail/formulário com resposta em até 24h úteis.
+- Incidentes críticos respondidos em até 4h úteis.
 
 ---
 
 ## Chat
 
 ### Políticas de Serviço
-- Limite de 50 mensagens por hora por par de usuários.
+- Limite de 80 mensagens por hora por par de usuários.
 - Dados criptografados com TLS 1.2+ e AES-256.
 - Controle por RBAC.
 - Logs de mensagens importantes mantidos.
