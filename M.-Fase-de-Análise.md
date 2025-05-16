@@ -19,7 +19,7 @@
 
 
 ## Serviços Candidatos
-![Untitled Diagram (1) (2) (1)](https://github.com/user-attachments/assets/90dc3f75-25ef-4b61-ace5-210d0ca6f2d3)
+![image](https://github.com/user-attachments/assets/1153928f-c20b-4daa-b135-9d52ef046e6c)
 
 ## Camadas de Serviços
 
