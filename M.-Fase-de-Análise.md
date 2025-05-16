@@ -59,9 +59,11 @@
 ### Buscar Usuário por Email
 ![image](https://github.com/user-attachments/assets/5b383909-c709-4a8c-83e7-61bf2cad6fe5)
 
-
 ### Enviar Código de Verificação
 ![image](https://github.com/user-attachments/assets/1cf770d6-adf7-40b5-bb3c-c931a4bd12c1)
+
+### Enviar Notificação
+![Screenshot_2](https://github.com/user-attachments/assets/08099709-a46b-4d3e-9286-a9fe158e3577)
 
 ## Análise de gaps
 Analisamos que não teremos gaps em nosso projeto. Como todos os serviços que utilizaremos para fazer a integração do fluxo do projeto serão projetados por nós ao decorrer do desenvolvimento do projeto, teremos garantia que: <br/>
