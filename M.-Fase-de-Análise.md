@@ -19,9 +19,7 @@
 
 
 ## Serviços Candidatos
-
-<img width="332" alt="image" src="https://github.com/user-attachments/assets/ee4227a6-0bc8-4731-bc9e-806b20e24d38" />
-
+![Screenshot_1](https://github.com/user-attachments/assets/b465aa76-7045-49f4-8bc6-0ee44e3b1072)
 
 ## Camadas de Serviços
 
