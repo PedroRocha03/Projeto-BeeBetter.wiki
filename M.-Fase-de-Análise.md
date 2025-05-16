@@ -63,7 +63,7 @@
 ![image](https://github.com/user-attachments/assets/1cf770d6-adf7-40b5-bb3c-c931a4bd12c1)
 
 ### Enviar Notificação
-![Screenshot_2](https://github.com/user-attachments/assets/08099709-a46b-4d3e-9286-a9fe158e3577)
+![image](https://github.com/user-attachments/assets/65aaea84-7501-4a78-9912-681c3cfd8d05)
 
 ## Análise de gaps
 Analisamos que não teremos gaps em nosso projeto. Como todos os serviços que utilizaremos para fazer a integração do fluxo do projeto serão projetados por nós ao decorrer do desenvolvimento do projeto, teremos garantia que: <br/>
