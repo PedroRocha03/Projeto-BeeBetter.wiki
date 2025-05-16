@@ -1,9 +1,7 @@
 # Esquemas de mensagens
-![Untitled Diagram (1)](https://github.com/user-attachments/assets/e66beeb9-1c94-4fb5-b790-8cb534a8981f)
+![Untitled Diagram (1) (2)](https://github.com/user-attachments/assets/3b47e8b8-a385-4563-bc22-20d87acd8201)
 
 # Interfaces dos serviços
-
-# Políticas e SLAs
 
 ## Comunidade
 
