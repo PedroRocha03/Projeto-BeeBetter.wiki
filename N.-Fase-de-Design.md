@@ -1,8 +1,8 @@
-# Mensagens dos serviços
+# Esquemas de mensagens
 
 # Interfaces dos serviços
 
-# Políticas e SLA's
+# Políticas e SLAs
 
 # Diagramas de realização
 
