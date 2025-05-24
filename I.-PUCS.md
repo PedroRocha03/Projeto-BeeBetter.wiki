@@ -2,7 +2,7 @@
 
 ### UC-01 - Criar Comunidade
 
-Tipo de Interação → Média e Complexa → Interface de Usuário e API → 5 <br/>
+Tipo de Interação → Média e Complexa → 5 <br/>
 Complexidade RNs → Simples → RN03 → 1 <br/>
 Número de Entidades → Simples → Comunidade → 1 <br/>
 Manipulação de Dados → Média → Criação de Comunidade → 2 <br/>
